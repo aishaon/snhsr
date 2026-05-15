@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News & Blog - Shishu Niketan High School</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>* { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-light font-sans">
+    <div class="bg-dark text-white text-sm py-2">
+        <div class="container mx-auto px-4 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="flex items-center gap-2"><i class="fas fa-phone-alt text-accent"></i><span>+880 2 1234567</span></span>
+                <span class="flex items-center gap-2"><i class="fas fa-envelope text-accent"></i><span>info@snhs.edu.bd</span></span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="#" class="text-white hover:text-accent transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white hover:text-accent transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white hover:text-accent transition"><i class="fab fa-youtube"></i></a>
+                <a href="login.html" class="bg-accent hover:bg-amber-600 text-dark px-3 py-1 rounded font-medium transition"><i class="fas fa-sign-in-alt mr-1"></i> Portal</a>
+            </div>
+        </div>
+    </div>
+    <nav class="bg-white shadow-md sticky top-0 z-50" id="navbar">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <a href="home.html" class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center"><span class="text-white font-bold text-xl">SN</span></div>
+                    <div><h1 class="text-lg font-bold text-dark leading-tight">Shishu Niketan</h1><p class="text-xs text-gray-500">High School</p></div>
+                </a>
+                <div class="hidden lg:flex items-center gap-1">
+                    <a href="home.html" class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative">Home</a>
+                    <div class="relative group">
+                        <button class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative flex items-center gap-1">About <i class="fas fa-chevron-down text-xs"></i></button>
+                        <div class="absolute top-full left-0 w-48 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                            <a href="about.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">About Us</a>
+                            <a href="history.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">History</a>
+                            <a href="mission-vision.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Mission & Vision</a>
+                            <a href="principal-message.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Principal Message</a>
+                            <a href="governing-body.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Governing Body</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative flex items-center gap-1">Academic <i class="fas fa-chevron-down text-xs"></i></button>
+                        <div class="absolute top-full left-0 w-48 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                            <a href="academic.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Academic Overview</a>
+                            <a href="class-6.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Class Six</a>
+                            <a href="class-7.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Class Seven</a>
+                            <a href="class-8.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Class Eight</a>
+                            <a href="class-9.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Class Nine</a>
+                            <a href="class-10.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Class Ten</a>
+                            <a href="syllabus.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Syllabus</a>
+                            <a href="class-routine.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Class Routine</a>
+                            <a href="academic-calendar.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Academic Calendar</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative flex items-center gap-1">People <i class="fas fa-chevron-down text-xs"></i></button>
+                        <div class="absolute top-full left-0 w-48 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                            <a href="teachers.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Teachers</a>
+                            <a href="staff.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Staff</a>
+                            <a href="student-list.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Students</a>
+                            <a href="alumni.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Alumni</a>
+                        </div>
+                    </div>
+                    <a href="admission.html" class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative">Admission</a>
+                    <div class="relative group">
+                        <button class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative flex items-center gap-1">Results <i class="fas fa-chevron-down text-xs"></i></button>
+                        <div class="absolute top-full left-0 w-48 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                            <a href="result-search.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Search Result</a>
+                            <a href="grading-system.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Grading System</a>
+                        </div>
+                    </div>
+                    <a href="notice.html" class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative">Notices</a>
+                    <div class="relative group">
+                        <button class="nav-link px-4 py-2 text-dark hover:text-primary font-medium relative flex items-center gap-1">More <i class="fas fa-chevron-down text-xs"></i></button>
+                        <div class="absolute top-full left-0 w-48 bg-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                            <a href="events.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Events</a>
+                            <a href="gallery.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Gallery</a>
+                            <a href="downloads.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Downloads</a>
+                            <a href="contact.html" class="block px-4 py-2 text-dark hover:bg-gray-50 hover:text-primary">Contact</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="lg:hidden text-dark text-xl" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+        <div class="lg:hidden mobile-menu bg-white border-t" id="mobileMenu">
+            <div class="container mx-auto px-4 py-4">
+                <a href="home.html" class="block py-2 text-dark hover:text-primary font-medium">Home</a>
+                <button onclick="toggleSubMenu('aboutSub')" class="block w-full text-left py-2 text-dark hover:text-primary font-medium flex items-center justify-between">About <i class="fas fa-chevron-down"></i></button>
+                <div class="hidden pl-4" id="aboutSub">
+                    <a href="about.html" class="block py-2 text-gray-600">About Us</a>
+                    <a href="history.html" class="block py-2 text-gray-600">History</a>
+                    <a href="mission-vision.html" class="block py-2 text-gray-600">Mission & Vision</a>
+                    <a href="principal-message.html" class="block py-2 text-gray-600">Principal Message</a>
+                    <a href="governing-body.html" class="block py-2 text-gray-600">Governing Body</a>
+                </div>
+                <button onclick="toggleSubMenu('academicSub')" class="block w-full text-left py-2 text-dark hover:text-primary font-medium flex items-center justify-between">Academic <i class="fas fa-chevron-down"></i></button>
+                <div class="hidden pl-4" id="academicSub">
+                    <a href="academic.html" class="block py-2 text-gray-600">Academic Overview</a>
+                    <a href="class-6.html" class="block py-2 text-gray-600">Class Six</a>
+                    <a href="class-7.html" class="block py-2 text-gray-600">Class Seven</a>
+                    <a href="class-8.html" class="block py-2 text-gray-600">Class Eight</a>
+                    <a href="class-9.html" class="block py-2 text-gray-600">Class Nine</a>
+                    <a href="class-10.html" class="block py-2 text-gray-600">Class Ten</a>
+                    <a href="syllabus.html" class="block py-2 text-gray-600">Syllabus</a>
+                    <a href="class-routine.html" class="block py-2 text-gray-600">Class Routine</a>
+                </div>
+                <button onclick="toggleSubMenu('peopleSub')" class="block w-full text-left py-2 text-dark hover:text-primary font-medium flex items-center justify-between">People <i class="fas fa-chevron-down"></i></button>
+                <div class="hidden pl-4" id="peopleSub">
+                    <a href="teachers.html" class="block py-2 text-gray-600">Teachers</a>
+                    <a href="staff.html" class="block py-2 text-gray-600">Staff</a>
+                    <a href="student-list.html" class="block py-2 text-gray-600">Students</a>
+                    <a href="alumni.html" class="block py-2 text-gray-600">Alumni</a>
+                </div>
+                <a href="admission.html" class="block py-2 text-dark hover:text-primary font-medium">Admission</a>
+                <a href="result-search.html" class="block py-2 text-dark hover:text-primary font-medium">Results</a>
+                <a href="notice.html" class="block py-2 text-dark hover:text-primary font-medium">Notices</a>
+                <a href="events.html" class="block py-2 text-dark hover:text-primary font-medium">Events</a>
+                <a href="gallery.html" class="block py-2 text-dark hover:text-primary font-medium">Gallery</a>
+                <a href="contact.html" class="block py-2 text-dark hover:text-primary font-medium">Contact</a>
+                <a href="login.html" class="block mt-4 text-center bg-accent text-dark px-4 py-2 rounded font-medium"><i class="fas fa-sign-in-alt mr-1"></i> Student Portal</a>
+            </div>
+        </div>
+    </nav>
+    <section class="py-12 bg-white"><div class="container mx-auto px-4 max-w-3xl">
+        <h1 class="text-2xl font-bold text-dark mb-6">News & Blog</h1>
+        <div class="space-y-4">
+            <a href="blog-single.html" class="block bg-white rounded-xl shadow-sm p-6 border">
+                <p class="text-sm text-primary mb-1">News</p>
+                <h2 class="font-bold text-dark mb-2">School Wins National Science Fair</h2>
+                <p class="text-gray-500 text-sm mb-2">Our students won first place in the national science fair...</p>
+                <p class="text-gray-400 text-xs">January 10, 2026</p>
+            </a>
+            <a href="blog-single.html" class="block bg-white rounded-xl shadow-sm p-6 border">
+                <p class="text-sm text-primary mb-1">Blog</p>
+                <h2 class="font-bold text-dark mb-2">Tips for SSC Preparation</h2>
+                <p class="text-gray-500 text-sm mb-2">Study tips from our experienced teachers...</p>
+                <p class="text-gray-400 text-xs">January 5, 2026</p>
+            </a>
+        </div>
+    </div></section>
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div><h3 class="text-lg font-bold mb-4">Shishu Niketan High School</h3><p class="text-gray-400 text-sm">Excellence in education since 1985. Dedicated to nurturing future leaders through quality education and holistic development.</p></div>
+                <div><h3 class="text-lg font-bold mb-4">Quick Links</h3><ul class="space-y-2 text-sm text-gray-400"><li><a href="notice.html" class="hover:text-accent">Notices</a></li><li><a href="academic.html" class="hover:text-accent">Academic</a></li><li><a href="admission.html" class="hover:text-accent">Admission</a></li><li><a href="result-search.html" class="hover:text-accent">Results</a></li></ul></div>
+                <div><h3 class="text-lg font-bold mb-4">Academic</h3><ul class="space-y-2 text-sm text-gray-400"><li><a href="syllabus.html" class="hover:text-accent">Syllabus</a></li><li><a href="class-routine.html" class="hover:text-accent">Class Routine</a></li><li><a href="exam-routine.html" class="hover:text-accent">Exam Routine</a></li><li><a href="academic-calendar.html" class="hover:text-accent">Calendar</a></li></ul></div>
+                <div><h3 class="text-lg font-bold mb-4">Contact Info</h3><ul class="space-y-2 text-sm text-gray-400"><li><i class="fas fa-map-marker-alt mr-2 text-accent"></i>123 School Road, Dhaka</li><li><i class="fas fa-phone mr-2 text-accent"></i>+880 2 1234567</li><li><i class="fas fa-envelope mr-2 text-accent"></i>info@snhs.edu.bd</li></ul></div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-sm text-gray-400"><p>&copy; 2026 Shishu Niketan High School. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script>
+        function toggleMobileMenu() { var menu = document.getElementById('mobileMenu'); menu.classList.toggle('hidden'); }
+        function toggleSubMenu(id) { var sub = document.getElementById(id); sub.classList.toggle('hidden'); }
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

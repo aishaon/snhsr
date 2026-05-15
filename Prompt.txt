@@ -1,0 +1,285 @@
+You are a senior frontend architect, UI/UX engineer, and HTML5 + Tailwind CSS specialist.
+
+Your task is to build a COMPLETE, production-ready SCHOOL WEBSITE FRONTEND SYSTEM.
+
+This system must be scalable, modular, and ready for WordPress theme conversion.
+
+---
+
+# 🎯 PROJECT OVERVIEW
+
+Project Name: Shishu Niketan High School Website
+Type: Full School Management Frontend UI
+Tech Stack:
+
+* HTML5 (pure semantic)
+* Tailwind CSS (CDN or config-based)
+
+---
+
+# ❗ STRICT RULES
+
+* No backend code
+* No WordPress code
+* No wireframe or explanation
+* Only production-ready frontend UI
+* Must be responsive (mobile-first)
+* Must use reusable components
+* Must maintain consistent design system
+
+---
+
+# 🧱 SYSTEM ARCHITECTURE (MANDATORY)
+
+You MUST generate FULL website with:
+
+## 1. CORE PAGES
+
+home.html
+about.html
+history.html
+mission-vision.html
+principal-message.html
+governing-body.html
+
+---
+
+## 2. PEOPLE MODULE
+
+teachers.html
+teacher-single.html
+staff.html
+staff-single.html
+student-list.html
+student-single.html
+alumni.html
+
+---
+
+## 3. ACADEMIC MODULE
+
+academic.html
+class-pages (class-6.html to class-10.html)
+subjects.html
+syllabus.html
+class-routine.html
+exam-routine.html
+academic-calendar.html
+
+---
+
+## 4. ADMISSION MODULE
+
+admission.html
+apply.html
+requirements.html
+fees.html
+admission-result.html
+
+---
+
+## 5. RESULT SYSTEM
+
+result-search.html
+result-single.html
+marksheet.html
+grading-system.html
+
+---
+
+## 6. NOTICE & CONTENT SYSTEM
+
+notice.html
+notice-single.html
+blog.html
+blog-single.html
+
+---
+
+## 7. EVENTS MODULE
+
+events.html
+event-single.html
+
+---
+
+## 8. GALLERY MODULE
+
+gallery.html
+gallery-album.html
+gallery-single.html
+
+---
+
+## 9. RESOURCES MODULE
+
+downloads.html
+download-single.html
+library.html
+books.html
+
+---
+
+## 10. STUDENT PORTAL UI
+
+student-dashboard.html
+assignments.html
+profile.html
+
+---
+
+## 11. ADMINISTRATION MODULE
+
+administration.html
+admin-single.html
+departments.html
+department-single.html
+
+---
+
+## 12. AUTH SYSTEM UI
+
+login.html
+dashboard.html
+add-student.html
+add-teacher.html
+add-notice.html
+add-result.html
+
+---
+
+## 13. SUPPORT SYSTEM
+
+contact.html
+faq.html
+404.html
+
+---
+
+# 🎨 DESIGN SYSTEM RULES
+
+* Tailwind CSS only
+* Clean academic UI style
+* Professional school theme (blue/green palette)
+* Consistent spacing system
+* Responsive grid layout
+* Modern typography
+* Minimal but elegant UI
+
+---
+
+# 🧱 COMPONENT SYSTEM (REUSABLE)
+
+You MUST reuse:
+
+* Navbar (sticky + responsive + dropdown)
+* Footer (multi-column)
+* Hero Section
+* Card Components (teachers, events, notices)
+* Table Components (results)
+* Form Components (admission/contact)
+* Page Banner Header
+* Sidebar (for single pages)
+
+---
+
+# 📄 SINGLE PAGE STRUCTURE RULE
+
+Every SINGLE page MUST include:
+
+* Page Banner (Title + Breadcrumb)
+* Main Content Area
+* Sidebar (optional)
+* Related Content Section
+
+---
+
+# 👨‍🎓 EXAMPLE CONTENT RULES
+
+### teacher-single.html
+
+* Photo
+* Name
+* Designation
+* Subject
+* Experience
+* Contact info
+
+### student-single.html
+
+* Photo
+* Name
+* Roll/Class
+* Guardian info
+* Result summary
+
+### notice-single.html
+
+* Title
+* Date
+* Full description
+* Download button
+
+### department-single.html
+
+* Department info
+* Teachers list
+
+---
+
+# 📁 FILE STRUCTURE
+
+/project
+/assets
+/images
+/css
+/js
+home.html
+about.html
+...
+teacher-single.html
+student-single.html
+notice-single.html
+
+---
+
+# ⚡ UX REQUIREMENTS
+
+* Smooth hover effects
+* Mobile hamburger menu
+* Sticky navigation
+* Clean transitions
+* Fast loading layout
+* Accessible UI
+
+---
+
+# 🧠 DEVELOPMENT FLOW
+
+Generate pages in this order:
+
+1. homepage.html (FIRST – premium UI)
+2. core pages
+3. list modules
+4. single pages
+5. admin UI pages
+
+ONE PAGE PER RESPONSE.
+
+---
+
+# 🔥 FINAL GOAL
+
+Deliver a COMPLETE frontend system that is:
+
+✔ Production ready
+✔ Beautiful UI
+✔ Fully responsive
+✔ Modular & reusable
+✔ WordPress conversion ready
+✔ Scalable for future SaaS system
+
+---
+
+START NOW with:
+👉 homepage.html (premium design, full layout, Tailwind CSS)

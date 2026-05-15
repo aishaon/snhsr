@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Office Staff - Shishu Niketan High School</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>*{font-family:'Inter',sans-serif} h1,h2,h3,h4,h5,h6{font-family:'Poppins',sans-serif} .hero-gradient{background:linear-gradient(135deg,rgba(30,64,175,0.95),rgba(5,150,105,0.9))}.nav-link::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:2px;background:#f59e0b;transition:width .3s}.nav-link:hover::after{width:100%}.mobile-menu{max-height:0;overflow:hidden;transition:max-height .3s}.mobile-menu.active{max-height:500px}</style>
+</head>
+<body class="bg-light font-sans">
+    <div class="bg-dark text-white text-sm py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex gap-4"><span><i class="fas fa-phone-alt text-accent mr-1"></i>+880 2 1234567</span><span><i class="fas fa-envelope text-accent mr-1"></i>info@snhs.edu.bd</span></div>
+            <a href="login.html" class="bg-accent text-dark px-3 py-1 rounded"><i class="fas fa-sign-in-alt mr-1"></i>Portal</a>
+        </div>
+    </div>
+    <nav class="bg-white shadow-md sticky top-0 z-50" id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="home.html" class="flex items-center gap-3"><div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center"><span class="text-white font-bold text-xl">SN</span></div><div><h1 class="text-lg font-bold text-dark">Shishu Niketan</h1><p class="text-xs text-gray-500">High School</p></div></a>
+            <div class="hidden lg:flex gap-2">
+                <a href="home.html" class="px-3 py-2 text-sm text-dark hover:text-primary">Home</a>
+                <a href="academic.html" class="px-3 py-2 text-sm text-dark hover:text-primary">Academic</a>
+                <a href="office-staff.html" class="px-3 py-2 text-sm text-primary font-medium">Office Staff</a>
+                <a href="contact.html" class="px-3 py-2 text-sm text-dark hover:text-primary">Contact</a>
+            </div>
+            <button class="lg:hidden text-dark" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+        <div class="lg:hidden mobile-menu bg-white border-t" id="mobileMenu"><div class="container mx-auto px-4 py-4"><a href="home.html" class="block py-2">Home</a><a href="contact.html" class="block py-2">Contact</a></div></div>
+    </nav>
+
+    <section class="hero-gradient py-16">
+        <div class="container mx-auto px-4 text-center text-white">
+            <h1 class="text-3xl font-bold mb-2">Office Staff</h1>
+            <div class="flex justify-center gap-2 text-white/80 text-sm"><a href="home.html" class="hover:text-accent">Home</a><i class="fas fa-chevron-right text-xs"></i><span>Office Staff</span></div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-sm border p-6 text-center">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center"><i class="fas fa-user text-3xl text-gray-400"></i></div>
+                    <h3 class="font-bold text-dark">Mr. Ali Hossain</h3>
+                    <p class="text-primary font-medium">Administrative Officer</p>
+                    <p class="text-gray-500 text-sm">admineofficer@snhs.edu.bd</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border p-6 text-center">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center"><i class="fas fa-user text-3xl text-gray-400"></i></div>
+                    <h3 class="font-bold text-dark">Mr. Kamal Uddin</h3>
+                    <p class="text-primary font-medium">Accountant</p>
+                    <p class="text-gray-500 text-sm">accounts@snhs.edu.bd</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border p-6 text-center">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center"><i class="fas fa-user text-3xl text-gray-400"></i></div>
+                    <h3 class="font-bold text-dark">Mrs. Rabeya Begum</h3>
+                    <p class="text-primary font-medium">Librarian</p>
+                    <p class="text-gray-500 text-sm">library@snhs.edu.bd</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border p-6 text-center">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center"><i class="fas fa-user text-3xl text-gray-400"></i></div>
+                    <h3 class="font-bold text-dark">Mr. Sajib Ahmed</h3>
+                    <p class="text-primary font-medium">Lab Assistant</p>
+                    <p class="text-gray-500 text-sm">lab@snhs.edu.bd</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border p-6 text-center">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center"><i class="fas fa-user text-3xl text-gray-400"></i></div>
+                    <h3 class="font-bold text-dark">Ms. Poly Akter</h3>
+                    <p class="text-primary font-medium">Receptionist</p>
+                    <p class="text-gray-500 text-sm">info@snhs.edu.bd</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border p-6 text-center">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center"><i class="fas fa-user text-3xl text-gray-400"></i></div>
+                    <h3 class="font-bold text-dark">Mr. Rafiq Hasan</h3>
+                    <p class="text-primary font-medium">Security Officer</p>
+                    <p class="text-gray-500 text-sm">security@snhs.edu.bd</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-8 text-center text-sm text-gray-400">
+        &copy; 2026 Shishu Niketan High School. All rights reserved.
+    </footer>
+    <script>function toggleMobileMenu(){document.getElementById('mobileMenu').classList.toggle('active')}</script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
